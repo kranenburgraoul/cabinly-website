@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Cabinly</title>
+  <meta name="description" content="Neem contact op met Cabinly — wij helpen je graag verder.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="announcement-bar">
+  <strong>Gratis verzending</strong> bij bestellingen boven de €50 &nbsp;·&nbsp; 30 dagen retourgarantie
+</div>
+
+<header class="site-header" id="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">cabin<span>ly</span></a>
+      <ul class="header-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">Over ons</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="shop.html">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </a>
+        <a href="#">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" x2="21" y1="6" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <button class="mobile-menu-toggle" onclick="openMobileNav()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav-overlay" id="mobile-nav">
+  <div class="mobile-nav-header">
+    <a href="index.html" class="header-logo" style="color:var(--navy)">cabin<span style="color:var(--olive)">ly</span></a>
+    <button class="mobile-nav-close" onclick="closeMobileNav()">✕</button>
+  </div>
+  <ul class="mobile-nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="about.html">Over ons</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="container">
+    <p class="section-label">Contact</p>
+    <h1>Wij helpen je<br><em>graag verder.</em></h1>
+    <p>Heb je een vraag over een bestelling, product of iets anders? Stuur ons een bericht en we reageren binnen één werkdag.</p>
+  </div>
+</div>
+
+<!-- Contact Content -->
+<section class="section" style="background:var(--sand);">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Contact Info -->
+      <div class="reveal">
+        <h3>Neem contact op</h3>
+        <p>We zijn er voor je — of je nu een vraag hebt over je bestelling, meer wil weten over een product, of gewoon even wil praten.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">✉</div>
+          <div>
+            <strong style="font-size:0.82rem;letter-spacing:0.04em;display:block;margin-bottom:0.2rem;">E-mail</strong>
+            <span>hallo@cabinly.nl</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🕐</div>
+          <div>
+            <strong style="font-size:0.82rem;letter-spacing:0.04em;display:block;margin-bottom:0.2rem;">Openingstijden</strong>
+            <span>Maandag t/m vrijdag: 9:00 – 17:00</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📦</div>
+          <div>
+            <strong style="font-size:0.82rem;letter-spacing:0.04em;display:block;margin-bottom:0.2rem;">Reactietijd</strong>
+            <span>Binnen 1 werkdag</span>
+          </div>
+        </div>
+
+        <!-- Quick FAQ -->
+        <div style="margin-top:2.5rem;padding-top:2.5rem;border-top:1px solid var(--stone);">
+          <h4 style="font-family:var(--font-display);font-size:1.3rem;color:var(--navy);margin-bottom:1.5rem;">Veelgestelde vragen</h4>
+
+          <details style="margin-bottom:1rem;border:1px solid var(--stone);border-radius:2px;overflow:hidden;">
+            <summary style="padding:1rem 1.25rem;cursor:pointer;font-size:0.9rem;font-weight:500;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center;background:var(--white);">
+              Hoe lang duurt verzending?
+              <span style="color:var(--olive);font-size:1.2rem;transition:transform 0.2s;">+</span>
+            </summary>
+            <div style="padding:1rem 1.25rem;font-size:0.88rem;background:var(--white);color:#555;border-top:1px solid var(--stone);">
+              Bestellingen worden binnen 1-2 werkdagen verstuurd. Bezorging duurt gemiddeld 2-4 werkdagen binnen Nederland.
+            </div>
+          </details>
+
+          <details style="margin-bottom:1rem;border:1px solid var(--stone);border-radius:2px;overflow:hidden;">
+            <summary style="padding:1rem 1.25rem;cursor:pointer;font-size:0.9rem;font-weight:500;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center;background:var(--white);">
+              Kan ik mijn bestelling retourneren?
+              <span style="color:var(--olive);font-size:1.2rem;">+</span>
+            </summary>
+            <div style="padding:1rem 1.25rem;font-size:0.88rem;background:var(--white);color:#555;border-top:1px solid var(--stone);">
+              Ja, je hebt 30 dagen om je bestelling te retourneren. Het product moet ongebruikt en in de originele verpakking zijn. Stuur ons een e-mail voor de retourinstructies.
+            </div>
+          </details>
+
+          <details style="margin-bottom:1rem;border:1px solid var(--stone);border-radius:2px;overflow:hidden;">
+            <summary style="padding:1rem 1.25rem;cursor:pointer;font-size:0.9rem;font-weight:500;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center;background:var(--white);">
+              Wat zijn de betaalopties?
+              <span style="color:var(--olive);font-size:1.2rem;">+</span>
+            </summary>
+            <div style="padding:1rem 1.25rem;font-size:0.88rem;background:var(--white);color:#555;border-top:1px solid var(--stone);">
+              We accepteren iDEAL, creditcard (Visa/Mastercard), PayPal en Klarna (achteraf betalen). Alle betalingen zijn beveiligd.
+            </div>
+          </details>
+
+          <details style="border:1px solid var(--stone);border-radius:2px;overflow:hidden;">
+            <summary style="padding:1rem 1.25rem;cursor:pointer;font-size:0.9rem;font-weight:500;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center;background:var(--white);">
+              Leveren jullie ook buiten Nederland?
+              <span style="color:var(--olive);font-size:1.2rem;">+</span>
+            </summary>
+            <div style="padding:1rem 1.25rem;font-size:0.88rem;background:var(--white);color:#555;border-top:1px solid var(--stone);">
+              Ja! We leveren in heel Europa. Bezorgkosten en levertijden variëren per land. Gratis verzending geldt voor bestellingen boven €50 binnen Nederland.
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-block reveal reveal-delay-2">
+        <h3 style="font-family:var(--font-display);font-size:1.6rem;color:var(--navy);margin-bottom:1.75rem;">Stuur een bericht</h3>
+
+        <form id="contact-form" onsubmit="handleContactSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">Voornaam</label>
+              <input type="text" id="first-name" name="first-name" placeholder="Jouw voornaam" required>
+            </div>
+            <div class="form-group">
+              <label for="last-name">Achternaam</label>
+              <input type="text" id="last-name" name="last-name" placeholder="Jouw achternaam" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mailadres</label>
+            <input type="email" id="email" name="email" placeholder="jouw@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="order-number">Bestelnummer (optioneel)</label>
+            <input type="text" id="order-number" name="order-number" placeholder="bijv. #CAB-12345">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Onderwerp</label>
+            <select id="subject" name="subject" required>
+              <option value="" disabled selected>Kies een onderwerp</option>
+              <option value="order">Vraag over mijn bestelling</option>
+              <option value="product">Vraag over een product</option>
+              <option value="return">Retourneren</option>
+              <option value="shipping">Verzending & levering</option>
+              <option value="wholesale">Wholesale / samenwerking</option>
+              <option value="other">Overig</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Jouw bericht</label>
+            <textarea id="message" name="message" placeholder="Beschrijf jouw vraag of opmerking zo duidelijk mogelijk..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;" id="submit-btn">
+            Verstuur bericht
+          </button>
+
+          <div id="form-success" style="display:none;margin-top:1.5rem;padding:1rem 1.25rem;background:rgba(122,130,106,0.12);border:1px solid var(--olive);border-radius:2px;color:var(--olive);font-size:0.88rem;text-align:center;">
+            ✓ Bedankt voor je bericht! We reageren binnen één werkdag.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Reassurance Strip -->
+<section style="background:var(--navy);padding:3rem 0;">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;text-align:center;">
+      <div class="reveal">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">⚡</div>
+        <div style="font-size:0.82rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--olive);margin-bottom:0.4rem;font-weight:500;">Snelle reactie</div>
+        <div style="color:rgba(245,241,232,0.6);font-size:0.85rem;">Binnen 1 werkdag</div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🤝</div>
+        <div style="font-size:0.82rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--olive);margin-bottom:0.4rem;font-weight:500;">Persoonlijke service</div>
+        <div style="color:rgba(245,241,232,0.6);font-size:0.85rem;">Echt een mens — geen bot</div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">✅</div>
+        <div style="font-size:0.82rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--olive);margin-bottom:0.4rem;font-weight:500;">Altijd opgelost</div>
+        <div style="color:rgba(245,241,232,0.6);font-size:0.85rem;">100% klanttevredenheid</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="header-logo">cabin<span>ly</span></a>
+        <p>Premium travel essentials voor reizigers die slimmer willen inpakken en comfortabeler willen reizen.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="shop.html">Alle producten</a></li>
+          <li><a href="shop.html?cat=organize">Organiseer</a></li>
+          <li><a href="shop.html?cat=comfort">Comfort</a></li>
+          <li><a href="shop.html?cat=essentials">Essentials</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Info</h5>
+        <ul>
+          <li><a href="about.html">Over Cabinly</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Verzending & retour</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Service</h5>
+        <ul>
+          <li><a href="contact.html">Stuur een bericht</a></li>
+          <li><a href="#">hallo@cabinly.nl</a></li>
+          <li><a href="#">Ma–Vr: 9:00–17:00</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Cabinly. Alle rechten voorbehouden.</p>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  function openMobileNav() { document.getElementById('mobile-nav').classList.add('open'); }
+  function closeMobileNav() { document.getElementById('mobile-nav').classList.remove('open'); }
+
+  function handleContactSubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submit-btn');
+    btn.textContent = 'Versturen...';
+    btn.disabled = true;
+    setTimeout(() => {
+      document.getElementById('contact-form').style.opacity = '0.4';
+      document.getElementById('form-success').style.display = 'block';
+      btn.textContent = '✓ Verstuurd';
+    }, 1200);
+  }
+</script>
+</body>
+</html>

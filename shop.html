@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Cabinly</title>
+  <meta name="description" content="Alle Cabinly travel essentials — packing cubes, toilettassen, adapters en meer.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="announcement-bar">
+  <strong>Gratis verzending</strong> bij bestellingen boven de €50 &nbsp;·&nbsp; 30 dagen retourgarantie
+</div>
+
+<header class="site-header" id="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo">cabin<span>ly</span></a>
+      <ul class="header-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" class="active">Shop</a></li>
+        <li><a href="about.html">Over ons</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="shop.html">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </a>
+        <a href="#">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" x2="21" y1="6" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <button class="mobile-menu-toggle" onclick="openMobileNav()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav-overlay" id="mobile-nav">
+  <div class="mobile-nav-header">
+    <a href="index.html" class="header-logo" style="color:var(--navy)">cabin<span style="color:var(--olive)">ly</span></a>
+    <button class="mobile-nav-close" onclick="closeMobileNav()">✕</button>
+  </div>
+  <ul class="mobile-nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="about.html">Over ons</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="container">
+    <p class="section-label">Collectie</p>
+    <h1>Travel essentials,<br>zorgvuldig gekozen.</h1>
+    <p>Elk product geselecteerd om jouw reis rustiger, slimmer en comfortabeler te maken.</p>
+  </div>
+</div>
+
+<!-- Trust Bar -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-bar-inner">
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        <span>Gratis verzending v.a. €50</span>
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        <span>30 dagen retour</span>
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>2 jaar garantie</span>
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
+        <span>Veilig betalen</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Shop Content -->
+<section class="section" style="background: var(--sand); padding-top: 2.5rem;">
+  <div class="container">
+
+    <div class="shop-controls">
+      <div class="filter-tags">
+        <button class="filter-tag active" onclick="filterProducts('all', this)">Alles</button>
+        <button class="filter-tag" onclick="filterProducts('organize', this)">Organiseer</button>
+        <button class="filter-tag" onclick="filterProducts('comfort', this)">Comfort</button>
+        <button class="filter-tag" onclick="filterProducts('essentials', this)">Essentials</button>
+        <button class="filter-tag" onclick="filterProducts('bundles', this)">Bundels</button>
+      </div>
+      <select class="sort-select" onchange="sortProducts(this.value)">
+        <option value="popular">Meest populair</option>
+        <option value="price-asc">Prijs: laag → hoog</option>
+        <option value="price-desc">Prijs: hoog → laag</option>
+        <option value="newest">Nieuwste eerst</option>
+      </select>
+    </div>
+
+    <div class="products-grid" id="products-grid">
+
+      <div class="product-card reveal" data-cat="organize" data-price="34.95" data-popular="1">
+        <div class="product-card-image">
+          <div class="product-img-placeholder" style="background:linear-gradient(135deg,#e8edf5,#d0dbe8);">🧳</div>
+          <span class="product-badge bestseller">Bestseller</span>
+        </div>
+        <div class="product-card-body">
+          <h4>Packing Cubes Set</h4>
+          <p class="product-card-tagline">6-delige set — alles georganiseerd per categorie</p>
+          <div class="product-card-footer">
+            <div class="product-price">€34,95</div>
+            <button class="product-add-btn" title="Voeg toe aan winkelwagen">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-1" data-cat="organize" data-price="29.95" data-popular="2">
+        <div class="product-card-image">
+          <div class="product-img-placeholder" style="background:linear-gradient(135deg,#e8f0ec,#c8d8cc);">🪥</div>
+          <span class="product-badge new">Nieuw</span>
+        </div>
+        <div class="product-card-body">
+          <h4>Hanging Toiletry Bag</h4>
+          <p class="product-card-tagline">Hangt in elke badkamer — waterdicht interieur</p>
+          <div class="product-card-footer">
+            <div class="product-price">€29,95</div>
+            <button class="product-add-btn" title="Voeg toe aan winkelwagen">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-2" data-cat="essentials" data-price="19.95" data-popular="5">
+        <div class="product-card-image">
+          <div class="product-img-placeholder" style="background:linear-gradient(135deg,#edf0e8,#d5d8cc);">💧</div>
+        </div>
+        <div class="product-card-body">
+          <h4>Travel Bottle Set</h4>
+          <p class="product-card-tagline">4 lekvrije flesjes — TSA-proof</p>
+          <div class="product-card-footer">
+            <div class="product-price">€19,95</div>
+            <button class="product-add-btn" title="Voeg toe aan winkelwagen">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-3" data-cat="organize" data-price="24.95" data-popular="4">
+        <div class="product-card-image">
+          <div class="product-img-placeholder" style="background:linear-gradient(135deg,#ece8f0,#d0c8d8);">🔋</div>
+        </div>
+        <div class="product-card-body">
+          <h4>Cable Organizer Pouch</h4>
+          <p class="product-card-tagline">Nooit meer verward kabelgedoe in je tas</p>
+          <div class="product-card-footer">
+            <div class="product-price">€24,95</div>
+            <button class="product-add-btn" title="Voeg toe aan winkelwagen">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="comfort" data-price="39.95" data-popular="3">
+        <div class="product-card-image">
+          <div class="product-img-placeholder" style="background:linear-gradient(135deg,#f0e8ec,#d8c8cc);">🛩️</div>
+          <span class="product-badge bestseller">Bestseller</span>
+        </div>
+        <div class="product-card-body">
+          <h4>Memory Foam Neck Pillow</h4>
+          <p class="product-card-tagline">Ergonomisch ontwerp voor langere vluchten</p>
+          <div class="product-card-footer">
+            <div class="product-price">€39,95</div>
+            <button class="product-add-btn" title="Voeg toe aan winkelwagen">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-1" data-cat="comfort" data-price="16.95" data-popular="6">
+        <div class="product-card-image">
+          <div class="product-img-placeholder" style="background:linear-gradient(135deg,#f0ece5,#ddd5c5);">😴</div>
+        </div>
+        <div class="product-card-body">
+          <h4>Sleep Mask + Earplugs Set</h4>
+          <p class="product-card-tagline">Dieper slapen op elke vlucht</p>
+          <div class="product-card-footer">
+            <div class="product-price">€16,95</div>
+            <button class="product-add-btn" title="Voeg toe aan winkelwagen">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-2" data-cat="essentials" data-price="22.95" data-popular="7">
+        <div class="product-card-image">
+          <div class="product-img-placeholder" style="background:linear-gradient(135deg,#e5ede8,#ccd5cc);">⚖️</div>
+          <span class="product-badge new">Nieuw</span>
+        </div>
+        <div class="product-card-body">
+          <h4>Digital Luggage Scale</h4>
+          <p class="product-card-tagline">Nooit meer overgewicht bij de gate</p>
+          <div class="product-card-footer">
+            <div class="product-price">€22,95</div>
+            <button class="product-add-btn" title="Voeg toe aan winkelwagen">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-delay-3" data-cat="essentials" data-price="27.95" data-popular="8">
+        <div class="product-card-image">
+          <div class="product-img-placeholder" style="background:linear-gradient(135deg,#e5e8ec,#ccd0d8);">🔌</div>
+          <span class="product-badge bestseller">Bestseller</span>
+        </div>
+        <div class="product-card-body">
+          <h4>Universal Travel Adapter</h4>
+          <p class="product-card-tagline">Werkt in 150+ landen — 4 USB-poorten</p>
+          <div class="product-card-footer">
+            <div class="product-price">€27,95</div>
+            <button class="product-add-btn" title="Voeg toe aan winkelwagen">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bundle -->
+      <div class="product-card reveal" data-cat="bundles" data-price="79.95" data-popular="9" style="grid-column: span 2; display:flex; flex-direction:row;">
+        <div class="product-card-image" style="width:280px;flex-shrink:0;">
+          <div class="product-img-placeholder" style="background:linear-gradient(135deg,#1F3554,#2a4a72);height:100%;">✈️</div>
+          <span class="product-badge" style="background:var(--olive);">Bundel — bespaar €25</span>
+        </div>
+        <div class="product-card-body" style="display:flex;flex-direction:column;justify-content:center;padding:2rem;">
+          <h4 style="font-size:1.5rem;">Cabin Essentials Bundle</h4>
+          <p class="product-card-tagline" style="font-size:0.88rem;max-width:400px;margin-bottom:1.25rem;">
+            Packing Cubes + Toiletry Bag + Travel Adapter + Sleep Set — alles wat je nodig hebt voor een perfecte trip.
+          </p>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:1.5rem;">
+            <span style="font-size:0.72rem;padding:0.2rem 0.6rem;background:var(--stone);border-radius:1px;">🧳 Packing Cubes</span>
+            <span style="font-size:0.72rem;padding:0.2rem 0.6rem;background:var(--stone);border-radius:1px;">🪥 Toiletry Bag</span>
+            <span style="font-size:0.72rem;padding:0.2rem 0.6rem;background:var(--stone);border-radius:1px;">🔌 Travel Adapter</span>
+            <span style="font-size:0.72rem;padding:0.2rem 0.6rem;background:var(--stone);border-radius:1px;">😴 Sleep Set</span>
+          </div>
+          <div class="product-card-footer" style="justify-content:flex-start;gap:1.5rem;">
+            <div>
+              <div class="product-price">€79,95 <span class="original">€109,80</span></div>
+              <div style="font-size:0.75rem;color:var(--olive);margin-top:2px;">Je bespaart €29,85</div>
+            </div>
+            <button class="btn btn-primary" style="padding:0.75rem 1.5rem;font-size:0.8rem;">Voeg toe aan winkelwagen</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Email Signup -->
+<section class="email-signup">
+  <div class="container">
+    <p class="section-label" style="color:var(--olive);justify-content:center;margin-bottom:0.75rem;">Blijf op de hoogte</p>
+    <h2>Nieuwe producten?<br><em>Jij hoort het als eerste.</em></h2>
+    <p>Meld je aan en ontvang exclusieve aanbiedingen en travel tips.</p>
+    <form class="email-form" onsubmit="handleEmailSubmit(event)">
+      <input type="email" placeholder="jouw@email.com" required>
+      <button type="submit">Aanmelden</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="header-logo">cabin<span>ly</span></a>
+        <p>Premium travel essentials voor reizigers die slimmer willen inpakken en comfortabeler willen reizen.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="shop.html">Alle producten</a></li>
+          <li><a href="shop.html?cat=organize">Organiseer</a></li>
+          <li><a href="shop.html?cat=comfort">Comfort</a></li>
+          <li><a href="shop.html?cat=essentials">Essentials</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Info</h5>
+        <ul>
+          <li><a href="about.html">Over Cabinly</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Verzending & retour</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Service</h5>
+        <ul>
+          <li><a href="contact.html">Stuur een bericht</a></li>
+          <li><a href="#">hallo@cabinly.nl</a></li>
+          <li><a href="#">Ma–Vr: 9:00–17:00</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Cabinly. Alle rechten voorbehouden.</p>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08 });
+  reveals.forEach(el => observer.observe(el));
+
+  function openMobileNav() { document.getElementById('mobile-nav').classList.add('open'); }
+  function closeMobileNav() { document.getElementById('mobile-nav').classList.remove('open'); }
+
+  function filterProducts(cat, btn) {
+    document.querySelectorAll('.filter-tag').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+    const cards = document.querySelectorAll('#products-grid .product-card');
+    cards.forEach(card => {
+      if (cat === 'all' || card.dataset.cat === cat) {
+        card.style.display = '';
+        if (card.dataset.cat === 'bundles' && cat !== 'bundles' && cat !== 'all') {
+          card.style.display = 'none';
+        }
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  function sortProducts(val) {
+    const grid = document.getElementById('products-grid');
+    const cards = Array.from(grid.querySelectorAll('.product-card'));
+    cards.sort((a, b) => {
+      if (val === 'price-asc') return parseFloat(a.dataset.price) - parseFloat(b.dataset.price);
+      if (val === 'price-desc') return parseFloat(b.dataset.price) - parseFloat(a.dataset.price);
+      return parseInt(a.dataset.popular) - parseInt(b.dataset.popular);
+    });
+    cards.forEach(c => grid.appendChild(c));
+  }
+
+  function handleEmailSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button');
+    btn.textContent = '✓ Aangemeld!';
+    btn.style.background = '#4a6a5a';
+    setTimeout(() => { btn.textContent = 'Aanmelden'; btn.style.background = ''; }, 3000);
+  }
+
+  // Pre-filter from URL param
+  const urlCat = new URLSearchParams(window.location.search).get('cat');
+  if (urlCat) {
+    const btn = document.querySelector(`[onclick*="${urlCat}"]`);
+    if (btn) filterProducts(urlCat, btn);
+  }
+</script>
+</body>
+</html>
